@@ -1,0 +1,32 @@
+name: 规则裁决申请
+description: 一个争议一个问题。提交申请不等于批准某一规则。
+title: '[裁决] '
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: 裁决编号与范围
+      description: 先查 decisions/README.md；新争议写「新增」。注明模式、角色版本或牌类。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据与分歧
+      description: 固定提交的 Python 路径、行号或永久链接。分别列出现有行为、描述、测试和缺证处。
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 最小局面
+      description: 写明座次、可见信息、牌区、当前阶段和输入顺序。只用合成数据，不贴个人记录。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 人类可选方案和影响
+      description: 至少两个方案，列出各自的事件顺序、最终状态、反例及兼容影响。请维护者在回复中明确选择或另定方案。
+    validations:
+      required: true

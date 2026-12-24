@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.env
+.env.*
+*.log
+*.sqlite3
+*.thbrep
+/.reference/
+/.worktrees/
+/local/
